@@ -1,1 +1,1 @@
-how yo work
+* [Home](https://github.com/kishanhaldar78/myRPSgame.wiki.git)
